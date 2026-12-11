@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChartHarbor · Quanto de BTC cabe em mim?</title>
+<meta name="description" content="Calculadora gratuita: quanto do seu patrimônio pode estar em Bitcoin para uma queda forte não passar do que você aceita perder.">
+<style>:root{--bg:#061A37;--cover:#0B1115;--grid:#1C3354;--text:#F5F6F3;--text2:#A9B4C2;--acc:#F7931A;--bad:#E8467C;--good:#4A936B}
+*{box-sizing:border-box} body{margin:0;background:var(--cover);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.45}
+a{color:var(--acc)} header{padding:24px 6vw 12px;border-bottom:3px solid var(--acc)} .brand{letter-spacing:.25em;font-size:12px;color:var(--text2);font-weight:700}
+nav.tabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap} nav.tabs a{color:var(--text2);text-decoration:none;padding:6px 14px;border:1px solid var(--grid);border-radius:999px;font-size:14px}
+nav.tabs a.on{color:var(--cover);background:var(--acc);border-color:var(--acc);font-weight:700}
+main{padding:20px 6vw 40px;max-width:1100px} .hero{background:var(--bg);border:1px solid var(--grid);border-radius:14px;padding:22px 22px 18px;margin-bottom:18px}
+.kicker{font-size:13px;color:var(--text2);text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:clamp(24px,3.6vw,36px);line-height:1.2;margin:6px 0 4px} h1 b{color:var(--acc)} .sub{color:var(--text2);font-size:14px}
+h2{font-size:18px;margin:26px 0 10px} .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.pcard{background:var(--bg);border:1px solid var(--grid);border-radius:10px;padding:14px} .pcard h3{margin:0 0 6px;font-size:15px} .pcard p{margin:0;font-size:14px}
+details{background:var(--bg);border:1px solid var(--grid);border-radius:10px;padding:4px 14px;margin:12px 0} summary{cursor:pointer;font-weight:700;padding:10px 0;font-size:15px}
+details h3{font-size:14px;color:var(--text2);margin:16px 0 6px} table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right} th:first-child,td:first-child{text-align:left} th{color:var(--text2);font-weight:600}
+.note{font-size:12px;color:var(--text2)} ul{padding-left:20px} li{margin:4px 0}
+.btn{display:inline-block;background:var(--acc);color:var(--cover);font-weight:700;padding:10px 18px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+input,select{background:var(--cover);color:var(--text);border:1px solid var(--grid);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
+label{display:block;font-size:13px;color:var(--text2);margin:12px 0 5px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.rc{background:var(--bg);border:1px solid var(--grid);border-radius:10px;padding:14px} .rc .k{font-size:13px;color:var(--text2)}
+.rc .v{font-size:30px;font-weight:800;color:var(--acc);margin:4px 0} .rc .s{font-size:13px;color:var(--text2)}
+.box{background:var(--bg);border:1px solid var(--grid);border-radius:14px;padding:20px;max-width:760px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px} @media (max-width:600px){.row2{grid-template-columns:1fr}}
+.out{margin-top:16px;font-size:15px} input[type=range]{padding:0}
+.thermo{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;margin:10px 0} .chip{border:2px solid;border-radius:999px;padding:3px 12px;font-weight:700} .thermo .why{flex-basis:100%;font-size:12px;color:var(--text2)}
+</style></head><body>
+<header><div class="brand">CHARTHARBOR RESEARCH</div><nav class="tabs"><a href="index.html" class="">Esta semana</a><a href="trimestre.html" class="">Trimestre</a><a href="calculadora.html" class="on">Calculadora</a><a href="simulador.html" class="">Simulador</a></nav></header>
+<main>
+<h1 style="font-size:clamp(24px,3.4vw,34px);margin:4px 0 6px">Quanto de BTC cabe em mim?</h1>
+<p class="sub" style="color:var(--text2);max-width:760px">O BTC já caiu mais de 70% em um ano. A pergunta útil não é para onde ele vai, e sim quanto do seu dinheiro pode estar nele sem que uma queda dessas te faça vender no pior momento.</p>
+<div class="box">
+ <div class="row2">
+  <div><label for="tot">Quanto você tem investido, somando tudo</label><input id="tot" type="number" min="0" step="100" value="100000" inputmode="decimal"></div>
+  <div><label for="btc">Quanto disso já está em BTC (opcional)</label><input id="btc" type="number" min="0" step="100" value="0" inputmode="decimal"></div>
+ </div>
+ <label for="loss">Quanto do total você aceitaria ver cair por causa do BTC, sem vender: <b id="lossv">10%</b></label>
+ <input id="loss" type="range" min="1" max="50" step="1" value="10">
+ <div class="res" id="res"></div>
+ <div class="out" id="out"></div>
+ 
+</div>
+<h2>De onde vêm as quedas</h2>
+<p style="max-width:760px">Para cada dia desde 2014, medimos a pior queda do BTC nos 12 meses seguintes. Em metade dos casos ela foi de −49% ou mais (um ano comum). Em 1 de cada 10 casos passou de −70% (um ano ruim). A pior foi de −83%, a partir de 2017. Quedas futuras podem ser maiores que as do passado.</p>
+<p class="note" style="max-width:760px">Como referência, a BlackRock considera de 1% a 2% de BTC uma faixa razoável numa carteira com ações e títulos, porque acima disso o BTC passa a responder por uma parte desproporcional do risco (<a href="https://www.blackrock.com/institutions/en-us/insights/thought-leadership/portfolio-design/sizing-bitcoin-in-portfolios" target="_blank" rel="noopener">fonte</a>). Esta calculadora é educativa e não substitui uma avaliação do seu caso. Nada aqui é recomendação de compra ou venda.</p>
+</main>
+<script>
+const R={"comum": -0.48982813000684766, "ruim": -0.6972191254663458, "pior": -0.8339900882218974, "pior_ano": "2017", "desde": "2014", "n": 4018};
+const nf=d=>new Intl.NumberFormat('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=v=>nf(0).format(v);
+function calc(){
+ const tot=Math.max(0,+document.getElementById('tot').value||0), btc=Math.max(0,+document.getElementById('btc').value||0);
+ const L=+document.getElementById('loss').value/100; document.getElementById('lossv').textContent=nf(0).format(L*100)+'%';
+ const cards=[['Num ano comum','comum'],['Num ano ruim (1 em 10)','ruim'],['Na pior queda desde '+R.desde,'pior']];
+ document.getElementById('res').innerHTML=cards.map(([t,k])=>{
+  const dd=Math.abs(R[k]), f=Math.min(1,L/dd);
+  return `<div class="rc"><div class="k">${t} (queda de ${nf(0).format(dd*100)}%)</div><div class="v">até ${nf(0).format(f*100)}%</div><div class="s">do total em BTC: até ${money(tot*f)}</div></div>`;}).join('');
+ let out='';
+ if(tot>0&&btc>0){
+  const share=Math.min(1,btc/tot), ruim=Math.abs(R.ruim)*share, pior=Math.abs(R.pior)*share;
+  out=`Hoje você tem <b>${nf(0).format(share*100)}%</b> em BTC. Num ano ruim, o BTC tiraria cerca de <b>${nf(0).format(ruim*100)}%</b> do seu total (${money(tot*ruim)}); na pior queda já vista, <b>${nf(0).format(pior*100)}%</b>. `+
+   (ruim>L?`Isso passa do limite de ${nf(0).format(L*100)}% que você escolheu.`:`Isso fica dentro do limite de ${nf(0).format(L*100)}% que você escolheu.`);
+ }
+ document.getElementById('out').innerHTML=out;
+}
+['tot','btc','loss'].forEach(id=>document.getElementById(id).addEventListener('input',calc)); calc();
+</script></body></html>
