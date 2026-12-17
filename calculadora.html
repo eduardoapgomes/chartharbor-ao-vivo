@@ -40,14 +40,14 @@ label{display:block;font-size:13px;color:var(--text2);margin:12px 0 5px}
  <input id="loss" type="range" min="1" max="50" step="1" value="10">
  <div class="res" id="res"></div>
  <div class="out" id="out"></div>
- <div class="thermo"><span class="chip" style="border-color:#E8467C;color:#E8467C">● termômetro: tempestade</span><span>Em dias assim, desde 2016, o BTC caiu 20% ou mais no mês seguinte 2 em cada 10 vezes.</span><div class="why">Por quê: volatilidade dos últimos 30 dias a maior dos últimos 4 anos; preço 36% abaixo da média de 200 dias.</div></div>
+ 
 </div>
 <h2>De onde vêm as quedas</h2>
 <p style="max-width:760px">Para cada dia desde 2014, medimos a pior queda do BTC nos 12 meses seguintes. Em metade dos casos ela foi de −49% ou mais (um ano comum). Em 1 de cada 10 casos passou de −70% (um ano ruim). A pior foi de −83%, a partir de 2017. Quedas futuras podem ser maiores que as do passado.</p>
 <p class="note" style="max-width:760px">Como referência, a BlackRock considera de 1% a 2% de BTC uma faixa razoável numa carteira com ações e títulos, porque acima disso o BTC passa a responder por uma parte desproporcional do risco (<a href="https://www.blackrock.com/institutions/en-us/insights/thought-leadership/portfolio-design/sizing-bitcoin-in-portfolios" target="_blank" rel="noopener">fonte</a>). Esta calculadora é educativa e não substitui uma avaliação do seu caso. Nada aqui é recomendação de compra ou venda.</p>
 </main>
 <script>
-const R={"comum": -0.48982813000684766, "ruim": -0.6972191254663458, "pior": -0.8339900882218974, "pior_ano": "2017", "desde": "2014", "n": 4018};
+const R={"comum": -0.48982813000684766, "ruim": -0.6972191254663458, "pior": -0.8339900882218974, "pior_ano": "2017", "desde": "2014", "n": 4017};
 const nf=d=>new Intl.NumberFormat('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
 const money=v=>nf(0).format(v);
 function calc(){
