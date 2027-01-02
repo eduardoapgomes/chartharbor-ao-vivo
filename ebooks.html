@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChartHarbor · E-books</title>
+<meta name="description" content="E-books do ChartHarbor sobre o Bitcoin: a edição em vigor para assinantes e as edições anteriores grátis.">
+<style>:root{--bg:#061A37;--cover:#0B1115;--grid:#1C3354;--text:#F5F6F3;--text2:#A9B4C2;--acc:#F7931A;--bad:#E8467C;--good:#4A936B}
+*{box-sizing:border-box} body{margin:0;background:var(--cover);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.45}
+a{color:var(--acc)} header{padding:24px 6vw 12px;border-bottom:3px solid var(--acc)} .brand{letter-spacing:.25em;font-size:12px;color:var(--text2);font-weight:700}
+nav.tabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap} nav.tabs a{color:var(--text2);text-decoration:none;padding:6px 14px;border:1px solid var(--grid);border-radius:999px;font-size:14px}
+nav.tabs a.on{color:var(--cover);background:var(--acc);border-color:var(--acc);font-weight:700}
+main{padding:20px 6vw 40px;max-width:1100px} .hero{background:var(--bg);border:1px solid var(--grid);border-radius:14px;padding:22px 22px 18px;margin-bottom:18px}
+.kicker{font-size:13px;color:var(--text2);text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:clamp(24px,3.6vw,36px);line-height:1.2;margin:6px 0 4px} h1 b{color:var(--acc)} .sub{color:var(--text2);font-size:14px}
+h2{font-size:18px;margin:26px 0 10px} .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.pcard{background:var(--bg);border:1px solid var(--grid);border-radius:10px;padding:14px} .pcard h3{margin:0 0 6px;font-size:15px} .pcard p{margin:0;font-size:14px}
+details{background:var(--bg);border:1px solid var(--grid);border-radius:10px;padding:4px 14px;margin:12px 0} summary{cursor:pointer;font-weight:700;padding:10px 0;font-size:15px}
+details h3{font-size:14px;color:var(--text2);margin:16px 0 6px} table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right} th:first-child,td:first-child{text-align:left} th{color:var(--text2);font-weight:600}
+.note{font-size:12px;color:var(--text2)} ul{padding-left:20px} li{margin:4px 0}
+.btn{display:inline-block;background:var(--acc);color:var(--cover);font-weight:700;padding:10px 18px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+input,select{background:var(--cover);color:var(--text);border:1px solid var(--grid);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
+label{display:block;font-size:13px;color:var(--text2);margin:12px 0 5px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px}
+.ebook{background:var(--bg);border:1px solid var(--grid);border-top:4px solid var(--acc);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.ebook h3{margin:0;font-size:18px} .ebook .btn{align-self:flex-start;margin-top:auto}
+.tag{display:inline-block;align-self:flex-start;font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid var(--grid);color:var(--text2)}
+.tag.on{border-color:var(--acc);color:var(--acc)} .tag.sim{border-style:dashed}
+#unlock{display:none;background:var(--bg);border:1px solid var(--grid);border-radius:12px;padding:16px;margin-top:16px;max-width:460px}
+#msg{color:var(--bad);font-size:13px;min-height:18px;margin-top:8px}
+</style></head><body>
+<header><div class="brand">CHARTHARBOR RESEARCH</div><nav class="tabs"><a href="index.html" class="">Esta semana</a><a href="trimestre.html" class="">Trimestre</a><a href="calculadora.html" class="">Calculadora</a><a href="ebooks.html" class="on">E-books</a><a href="simulador.html" class="">Simulador</a></nav></header>
+<main>
+<h1 style="font-size:clamp(24px,3.4vw,34px);margin:4px 0 6px">E-books</h1>
+<p style="color:var(--text2);max-width:760px">A edição em vigor traz o plano completo do trimestre e é dos assinantes. Quando ela vence, fica grátis aqui: o histórico é público, inclusive quando a faixa errou.</p>
+<div class="shelf"><div class="ebook"><div class="tag on">em vigor · assinantes</div><h3>Revisão T1 2027 · Verão</h3><p class="note">01/01/2027 a 01/04/2027 · PDF, 0.9 MB</p><button class="btn" data-enc="ebooks/ChartHarbor_BTC_2027-T1.pdf.enc" data-name="ChartHarbor_BTC_2027-T1.pdf">Abrir (assinantes)</button><a class="note" href="comece.html">Ainda não assina? Veja o que vem no plano completo</a></div><div class="ebook"><div class="tag sim">simulação · grátis</div><h3>Edição de exemplo (2026-T4)</h3><p class="note">trimestre reconstruído só com os dados da época · PDF, 0.9 MB</p><a class="btn" href="ebooks/ChartHarbor_BTC_2026-T4.pdf" download>Baixar PDF</a></div></div>
+<form id="unlock" autocomplete="on"><label for="pw">Senha dos assinantes (a mesma do simulador)</label>
+<input id="pw" type="password" autocomplete="current-password" required>
+<label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input id="rem" type="checkbox" style="width:auto"> Lembrar neste aparelho</label>
+<button class="btn" style="margin-top:12px" type="submit">Abrir</button><div id="msg" role="alert"></div></form>
+<p class="note" style="margin-top:24px">Material educativo. Não é recomendação de compra ou venda. Edições anteriores ao lançamento são simulações.</p>
+</main>
+<script>
+const ENC = {"salt": "1976472b8b8e6c5ddb61ff714d5d1faf", "iter": 600000};
+const STORE = 'chartharbor-simulador-chave';
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64e = a => btoa(String.fromCharCode.apply(null, a));
+const hex = h => new Uint8Array(h.match(/../g).map(x => parseInt(x, 16)));
+let pending = null;
+async function deriveKey(pw) {
+  const km = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({name: 'PBKDF2', salt: hex(ENC.salt), iterations: ENC.iter, hash: 'SHA-256'}, km, 256));
+}
+async function openPdf(raw, url, name) {
+  const buf = new Uint8Array(await (await fetch(url)).arrayBuffer());
+  const k = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: buf.slice(0, 12)}, k, buf.slice(12));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([pt], {type: 'application/pdf'})); a.download = name; a.click();
+}
+document.querySelectorAll('button[data-enc]').forEach(b => b.onclick = async () => {
+  pending = b.dataset;
+  let saved = null; try { saved = localStorage.getItem(STORE); } catch (e) {}
+  if (saved) { try { await openPdf(b64d(saved), pending.enc, pending.name); return; } catch (e) {} }
+  document.getElementById('unlock').style.display = 'block'; document.getElementById('pw').focus();
+});
+document.getElementById('unlock').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const msg = document.getElementById('msg'); msg.textContent = 'Abrindo…';
+  try {
+    const raw = await deriveKey(document.getElementById('pw').value);
+    await openPdf(raw, pending.enc, pending.name);
+    if (document.getElementById('rem').checked) { try { localStorage.setItem(STORE, b64e(raw)); } catch (e) {} }
+    msg.textContent = '';
+  } catch (e) { msg.textContent = 'Senha incorreta. A senha muda a cada edição: confira a do material mais recente.'; }
+});
+</script></body></html>
